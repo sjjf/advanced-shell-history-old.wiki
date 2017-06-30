@@ -6,7 +6,7 @@ Introduction
 
 If you don't have root-access on a host but would still like to use this program, you can do that, but it requires a bit more configuration. This guide will cover the basics needed to get you up and running.
 
-This guide assumes that you have already [downloaded and compiled](HOWTO_Install.md) the project from source.
+This guide assumes that you have already [downloaded and compiled](HOWTO_Install) the project from source.
 
 Steps
 =====
@@ -62,9 +62,9 @@ ls -l
 ash_query -q CWD $ you should see the two commands above
 ```
 
-8. Done!  You can now explore the [advanced configuration options](HOWTO_Configure.md).
+8. Done!  You can now explore the [advanced configuration options](HOWTO_Configure).
 
-[Next](HOWTO_Configure.md)
+[Next](HOWTO_Configure)
 =========================
 
-Explore the [advanced configuration options](HOWTO_Configure.md) and customize what is logged or not logged.
+Explore the [advanced configuration options](HOWTO_Configure) and customize what is logged or not logged.

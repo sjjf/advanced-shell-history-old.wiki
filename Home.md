@@ -14,16 +14,16 @@ Here are some helpful guides to help you get started with the program.
 
 ### Guides
 
- [How to compile and install the program](HOWTO_Install.md)
+ [How to compile and install the program](HOWTO_Install)
 
- [Begin How to begin collecting history data.](HOWTO_Begin.md)
+ [Begin How to begin collecting history data.](HOWTO_Begin)
 
- [How to configure the program.](HOWTO_Configure.md)
+ [How to configure the program.](HOWTO_Configure)
 
- [How to view command history.](HOWTO_Query.md)
+ [How to view command history.](HOWTO_Query)
 
- [How to query the database manually.](HOWTO_Explore.md)
+ [How to query the database manually.](HOWTO_Explore)
 
- [How to contribute to this project.](HOWTO_Contribute.md)
+ [How to contribute to this project.](HOWTO_Contribute)
 
- [How to diagnose common problems.](HOWTO_Troubleshoot.md)
+ [How to diagnose common problems.](HOWTO_Troubleshoot)

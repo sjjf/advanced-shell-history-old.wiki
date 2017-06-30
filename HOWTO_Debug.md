@@ -19,7 +19,7 @@ Users can specify a visibility threshold in the settings - all levels of severit
 Details
 =======
 
-The program defines several configuration settings that allow you to customize where logged output is sent and which levels are to be visible. See [this guide to configuration](HOWTO_Configure.md) for general configuration details.
+The program defines several configuration settings that allow you to customize where logged output is sent and which levels are to be visible. See [this guide to configuration](HOWTO_Configure) for general configuration details.
 
 The settings you want to be aware of are:
 

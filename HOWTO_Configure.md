@@ -28,7 +28,7 @@ Settings
 
 The default location for the settings listed below is `/etc/ash/ash.conf`. This file is effectively sourced once into your shell environment when you source the shell code in `/usr/lib/advanced_shell_history/`. This allows the history logger to avoid reading and parsing the config file every time you enter a new command. This also means that you can modify your configuration directly in your shell.
 
-These are not things you will want to change every day, it's just good to be aware of your options early on. If all this seems overwhelming, you can [skip to the next section](HOWTO_Query.md) (the defaults are reasonable for most users).
+These are not things you will want to change every day, it's just good to be aware of your options early on. If all this seems overwhelming, you can [skip to the next section](HOWTO_Query) (the defaults are reasonable for most users).
 
 ### Customize
 
@@ -50,14 +50,14 @@ For example:
 
 | Environment Variable Name | Default Value | Description |
 |:-|:-:|:-|
-|ASH_CFG_LIB|`/usr/lib/advanced_shell_history`|The location of the sourced shell code. This is only changed when doing [custom installations](HOWTO_Custom.md)|
+|ASH_CFG_LIB|`/usr/lib/advanced_shell_history`|The location of the sourced shell code. This is only changed when doing [custom installations](HOWTO_Custom)|
 |ASH_LOG_BIN|`/usr/local/bin/_ash_log`|The binary used to log commands. This can be changed to select the Python version of the logger: `/usr/local/bin/_ash_log.py`.|
 
 #### General Options
 
 | Environment Variable Name | Default Value | Description |
 |:-|:-:|:-|
-|ASH_DISABLED|_unset_|If set, history collection is disabled. See the [troubleshooting guide](HOWTO_Troubleshoot.md) for details on when this is useful.|
+|ASH_DISABLED|_unset_|If set, history collection is disabled. See the [troubleshooting guide](HOWTO_Troubleshoot) for details on when this is useful.|
 |ASH_SESSION_ID|_unset_|The session id number created for the current session. If unset, a new session ID will be automatically created and this variable set by the sourced shell code.|
 
 #### `ash_query` Options
@@ -94,7 +94,7 @@ For example:
 |ASH_CFG_LOG_IPV6|true|Can be used to skip logging ipv6 host IP addresses.|
 |ASH_CFG_SKIP_LOOPBACK|true|Skip logging IP addresses for loopback devices (both ipv4 and ipv6).|
 
-[Next](HOWTO_Query.md)
+[Next](HOWTO_Query)
 =====================
 
-Now that you can configure the program, you should look at [how to query the database](HOWTO_Query.md) using the command.
+Now that you can configure the program, you should look at [how to query the database](HOWTO_Query) using the command.

@@ -9,7 +9,7 @@ Your ideas and contributions are welcome! If you would like to get involved, tha
 Details
 =======
 
-If you have found a bug, please see the [guide to enabling debugging output](HOWTO_Debug.md) so you can include as much information in [your issue report](https://github.com/sjjf/advanced-shell-history/issues) as possible.
+If you have found a bug, please see the [guide to enabling debugging output](HOWTO_Debug) so you can include as much information in [your issue report](https://github.com/sjjf/advanced-shell-history/issues) as possible.
 
 Bonus points if you include a patch with your bug report.
 

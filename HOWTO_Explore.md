@@ -4,7 +4,7 @@
 Introduction
 ============
 
-The best part about having your history data saved in a database is being able to use SQL to select interesting data. If you don't already know SQL, this can be troublesome. No worries! Fortunately this is a [relatively trivial DB schema](DBSchema.md) and this guide will help you get started.
+The best part about having your history data saved in a database is being able to use SQL to select interesting data. If you don't already know SQL, this can be troublesome. No worries! Fortunately this is a [relatively trivial DB schema](DBSchema) and this guide will help you get started.
 
 ## `ash_query`
 You can use the `ash_query` tool to inspect any of the existing saved queries.
@@ -70,7 +70,7 @@ Actual SQL:
     ;
 ```
 
-*Note:* if you are curious about the `'/${PWD}'` and `'/${PWD#//}'` literals in the query above, take a peek at [this explanation](DoubleSlash.md)
+*Note:* if you are curious about the `'/${PWD}'` and `'/${PWD#//}'` literals in the query above, take a peek at [this explanation](DoubleSlash)
 
 Notice that there is a *template form* and an *actual SQL* form. If you look at the entry in `/etc/ash/queries`, you will find this:
 
@@ -133,22 +133,22 @@ Enter SQL statements terminated with a ";"
 sqlite> 
 ```
 
-Please refer to the [schema description](DBSchema.md) for more details about the individual data pieces. Also, take a look at the `.help` ouput. Finally, take a look at the various [SQLite documents.](http://www.sqlite.org/docs.html)
+Please refer to the [schema description](DBSchema) for more details about the individual data pieces. Also, take a look at the `.help` ouput. Finally, take a look at the various [SQLite documents.](http://www.sqlite.org/docs.html)
 
 Debugging
 ---------
 
-If you are having problems understanding why something is not working as expected, please see this guide regarding [how to view debug info](HOWTO_Debug.md).
+If you are having problems understanding why something is not working as expected, please see this guide regarding [how to view debug info](HOWTO_Debug).
 
 References
 ----------
 
 [SQLite SQL Reference](http://www.sqlite.org/lang.html)
 
-[Next](HOWTO_Contribute.md)
+[Next](HOWTO_Contribute)
 ==========================
 
-If you've been following along through the HOWTO documents, you're done with the tutorial! If you have a fun query to share, [please feel free to share it](HOWTO_Contribute.md). Also, if you have an idea for a new feature or you found a bug in the code, [please share it!](HOWTO_Contribute.md)
+If you've been following along through the HOWTO documents, you're done with the tutorial! If you have a fun query to share, [please feel free to share it](HOWTO_Contribute). Also, if you have an idea for a new feature or you found a bug in the code, [please share it!](HOWTO_Contribute)
 
 This is a new program; if you have feedback, I would love to hear it. [Raise an issue](https://github.com/sjjf/advanced-shell-history/issues) and I'll get back to you.
 

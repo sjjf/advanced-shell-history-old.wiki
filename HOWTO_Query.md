@@ -24,14 +24,14 @@ $ ash_query -q CWD -f csv # display the CWD history in CSV format
 ```
 
 
-The data [formatters](Formatters.md) are built-in to the code, but the queries are not. They are saved in two possible locations
+The data [formatters](Formatters) are built-in to the code, but the queries are not. They are saved in two possible locations
 
  * `/etc/ash/queries` - the default system-wide file for saved queries
  * `~/.ash/queries` - the default file for user-written saved queries
 
 If you have not already sourced the shell code into your session, you will need to manually specify the database filename where `ash_query` should look.
 
-[Next](HOWTO_Explore.md)
+[Next](HOWTO_Explore)
 =======================
 
-Now that you are familiar with the tool to execute saved queries, take a look at what is involved in [writing your own queries in this guide](HOWTO_Explore.md).
+Now that you are familiar with the tool to execute saved queries, take a look at what is involved in [writing your own queries in this guide](HOWTO_Explore).

@@ -3,7 +3,7 @@
 Introduction
 ============
 
-Once you have [compiled and installed](HOWTO_Install.md) the program, you need to configure it to automatically collect command history data. This guide will walk you through the basic options to get you started.
+Once you have [compiled and installed](HOWTO_Install) the program, you need to configure it to automatically collect command history data. This guide will walk you through the basic options to get you started.
 
 Steps
 =====
@@ -51,9 +51,9 @@ ls -l
 ash_query -q CWD # You should see (at least) the previous ls command
 ```
 
-8. Done!  You may now proceed to the [advanced configuration](HOWTO_Configure.md) guide if you wish.  Also, feel free to browse the man pages for `ash_query`.
+8. Done!  You may now proceed to the [advanced configuration](HOWTO_Configure) guide if you wish.  Also, feel free to browse the man pages for `ash_query`.
 
-[Next](HOWTO_Configure.md)
+[Next](HOWTO_Configure)
 =========================
 
-Look at [this guide](HOWTO_Condigure.md) for more configuration options.
+Look at [this guide](HOWTO_Condigure) for more configuration options.

@@ -44,4 +44,4 @@ me@my_host://home/me $ ash_query -q CWD  # I ALSO want to see my homedir history
 
 If the CWD query did not have all three tests of the current working directory, the first and second invocations of `ash_query` in the example above would have totally different results.
 
-Also, if you really want to make this distinction, you can still [write your own query](HOWTO_Explore.md) to do just that!
+Also, if you really want to make this distinction, you can still [write your own query](HOWTO_Explore) to do just that!

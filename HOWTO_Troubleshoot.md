@@ -15,7 +15,7 @@ Since this is a brand new project, both the FAQ and the troubleshooting guides a
 Debugging
 ---------
 
-It may be worth your time to [turn on  more verbose debugging output](HOWTO_Debug.md) to help narrow down the issue.
+It may be worth your time to [turn on  more verbose debugging output](HOWTO_Debug) to help narrow down the issue.
 
 Common Problems
 ===============

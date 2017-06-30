@@ -12,7 +12,7 @@ Steps
 =====
 
 1. If you are running OSX - please refer to the [OSX
-Notes](HOWTO_Install_In_OSX.md)
+Notes](HOWTO_Install_In_OSX)
 
 2. Open a new terminal window.  The following steps will be performed within the shell.
 
@@ -37,7 +37,7 @@ NOTE: If there are problems compiling the C++ source on your system,�
 $ make build_python
 ```
 
-5. If you wish to install the package system-wide, you can use the included makefile target to do so.  If you do NOT want to install the package system-wide, see the guide for [custom installations](HOWTO_Custom.md).
+5. If you wish to install the package system-wide, you can use the included makefile target to do so.  If you do NOT want to install the package system-wide, see the guide for [custom installations](HOWTO_Custom).
 
 ```bash
 $ sudo make install
@@ -58,7 +58,7 @@ $ rm -rf advanced-shell-history-master ash-src.zip
 
 7. Congratulations!  The code compiled and is installed, but you are not quite done yet.  You still need to enable automatic logging for your account.
 
-[Next](HOWTO_Begin.md)
+[Next](HOWTO_Begin)
 =====================
 
-To learn about how to begin using the program, look at [this guide.](HOWTO_Begin.md)
+To learn about how to begin using the program, look at [this guide.](HOWTO_Begin)
